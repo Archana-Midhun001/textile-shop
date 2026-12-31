@@ -1,0 +1,81 @@
+{
+    "slides": [
+        {
+            "title": "Balaramapuram Kasavu & Festive Weaves",
+            "subtitle": "Handloom cotton sarees, double mundu sets, and baby textiles crafted in Kerala.",
+            "cta": "Shop Collection",
+            "link": "index.php?tab=promotii#catalog",
+            "image": "assets\/images\/slide-kasavu.jpg"
+        },
+        {
+            "title": "Onam Tissue Silk & Family Combos",
+            "subtitle": "Lightweight zari borders and breathable fabrics for celebrations.",
+            "cta": "Explore New Arrivals",
+            "link": "index.php?tab=nou#catalog",
+            "image": "assets\/images\/slide-festive.jpg"
+        }
+    ],
+    "kerala_categories": [
+        {
+            "title": "Kasavu Sarees",
+            "subtitle": "Temple zari borders",
+            "image": "assets\/images\/cat-kasavu.jpg"
+        },
+        {
+            "title": "Mundu & Shirts",
+            "subtitle": "Handloom men & boys",
+            "image": "assets\/images\/cat-kids-ethnic.jpg"
+        },
+        {
+            "title": "Festive Silks",
+            "subtitle": "Tissue & organza drapes",
+            "image": "assets\/images\/cat-sarees.jpg"
+        }
+    ],
+    "journal_guides": [
+        {
+            "title": "How to Care for Pure Kasavu Zari",
+            "subtitle": "Storage & gentle wash guide",
+            "image": "assets\/images\/cat-kasavu.jpg"
+        },
+        {
+            "title": "Choosing Mundu & Saree Lengths",
+            "subtitle": "Fit & drape sizing notes",
+            "image": "assets\/images\/cat-sarees.jpg"
+        },
+        {
+            "title": "Baby-Safe Cotton Weaves",
+            "subtitle": "Breathable everyday textiles",
+            "image": "assets\/images\/cat-kids-ethnic.jpg"
+        }
+    ],
+    "trust_strip": [
+        {
+            "icon": "★",
+            "title": "Kerala Handloom Direct",
+            "subtitle": "Authentic weaves & textiles"
+        },
+        {
+            "icon": "🛡",
+            "title": "Secure Ordering",
+            "subtitle": "Fast checkout from home"
+        },
+        {
+            "icon": "↻",
+            "title": "Click & Collect",
+            "subtitle": "Zero pickup fee in store"
+        },
+        {
+            "icon": "💬",
+            "title": "Specialist Support",
+            "subtitle": "Size & fabric guidance"
+        }
+    ],
+    "footer": {
+        "brand_note": "Authentic Kerala handloom sarees, mundu sets, and baby-safe textiles with transparent INR pricing.",
+        "address": "Nalanchira, Thiruvananthapuram, Kerala 695015",
+        "phone": "+91 471 254 0000",
+        "email": "support@keralatextile.in",
+        "copyright": "© 2026 Chicco Textile Demo • Kerala Handloom Direct"
+    }
+}

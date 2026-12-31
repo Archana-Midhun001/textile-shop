@@ -1,0 +1,43 @@
+[
+    {
+        "id": "rev_1",
+        "product_id": "p1",
+        "author": "Meera Nair",
+        "rating": 5,
+        "comment": "The kasavu zari border looks rich and the cotton is very soft for all-day wear.",
+        "date": "2026-12-20",
+        "reply": "Thank you, Meera! We are glad you loved the Balaramapuram weave.",
+        "reply_date": "2026-12-21"
+    },
+    {
+        "id": "rev_6b36398845300",
+        "product_id": null,
+        "author": "archana",
+        "rating": 4,
+        "comment": "feseg",
+        "date": "2026-12-31",
+        "reply": "ok",
+        "reply_date": "2026-12-31"
+    },
+    {
+        "id": "rev_6b36399f6305d",
+        "product_id": null,
+        "author": "archana",
+        "rating": 4,
+        "comment": "feseg",
+        "date": "2026-12-31",
+        "reply": "ok",
+        "reply_date": "2026-12-31"
+    },
+    {
+        "id": "rev_p2_6b363c39456ee",
+        "product_id": "p2",
+        "product_title": "Kuthampully Double Mundu & Shirt Festive Combo",
+        "author": "Archana Ajith",
+        "rating": 4,
+        "comment": "product good",
+        "date": "2026-12-31",
+        "reply": "thank ypu",
+        "reply_date": "2026-12-31"
+    }
+]

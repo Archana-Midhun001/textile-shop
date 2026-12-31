@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Silk & Sarees",
+        "slug": "silk-sarees",
+        "products": 1,
+        "image": "assets\/images\/cat-sarees.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Cotton & Linen",
+        "slug": "cotton-linen",
+        "products": 2,
+        "image": "assets\/images\/cat-kasavu.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Bridal & Organza",
+        "slug": "bridal-organza",
+        "products": 1,
+        "image": "assets\/images\/cat-kids-ethnic.jpg"
+    }
+]
