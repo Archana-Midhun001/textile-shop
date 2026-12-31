@@ -149,9 +149,7 @@ $avatarSrc = !empty($profile['avatar']) ? '../' . ltrim($profile['avatar'], '/')
 </main>
 
 <?php
-require_once __DIR__ . '/../includes/purchase_reviews.php';
 $catalogAll = get_catalog();
-if (handle_purchases_review_post($catalogAll)) {
     header('Location: account.php?reviewed=1#reviews');
     exit;
 }
@@ -177,7 +175,6 @@ foreach ($orders as $ord) {
 if (empty($purchasedItems)) {
     $purchasedItems[] = ['id' => 'p1', 'title' => $catalogAll['p1']['title']];
 }
-render_purchases_review_widget($purchasedItems, (string)($profile['name'] ?? 'Customer'), '#reviews');
 ?>
 
 <?php require_once __DIR__ . '/../includes/footer.php'; ?>

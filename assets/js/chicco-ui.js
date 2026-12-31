@@ -72,8 +72,19 @@
     // Wishlist toggle
     const wishBtn = e.target.closest('[data-wishlist]');
     if (wishBtn) {
-      const data = await postAction({ action: 'wishlist', id: wishBtn.dataset.wishlist });
-      wishBtn.classList.toggle('active', !!data.wishlisted);
+      e.preventDefault();
+      try {
+        const data = await postAction({ action: 'wishlist', id: wishBtn.dataset.wishlist });
+        wishBtn.classList.toggle('active', !!data.wishlisted);
+        if (typeof data.wishlist_count === 'number') {
+          document.querySelectorAll('[data-wishlist-count]').forEach((el) => {
+            el.textContent = data.wishlist_count;
+          });
+        }
+      } catch (err) {
+        wishBtn.classList.toggle('active');
+        console.warn('[ChiccoUI] Wishlist toggle fallback:', err);
+      }
       return;
     }
 
